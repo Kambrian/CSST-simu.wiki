@@ -7,4 +7,4 @@
 
 ## simulation requirement
 ## available resources
-## collaboration
+## projects & collaboration
