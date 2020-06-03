@@ -1,4 +1,3 @@
-# Agenda:
 
 ## CSST status and plan
 
@@ -14,8 +13,8 @@
 which simus are available, data location, data products.
 * cosmic growth 
 * non standard simu
- * modified gravity
- * non-standard GR
+  * modified gravity
+  * non-standard GR
 * neutrino
 
 ## projects & collaboration
