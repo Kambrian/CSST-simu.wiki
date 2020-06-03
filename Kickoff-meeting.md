@@ -4,13 +4,15 @@
 
 *   status
 *   science goals
+*   target selection, redshift range, magnitude limit, sky coverage, data products
 
 ## simulation requirement
 * boxsize
 * resolution
 
 ## available resources
-* cosmic growth: which simus are available, data location, data products.
+which simus are available, data location, data products.
+* cosmic growth 
 * non standard simu
 ** modified gravity
 ** non-standard GR
